@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>مغامرة التفوق - من إعداد مريم ومحمد البدري</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #fff3e0);
+      color: #333;
+      text-align: right;
+      margin: 0;
+      padding: 20px;
+      direction: rtl;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #006064;
+      text-shadow: 1px 1px 3px #ccc;
+    }
+    h2 {
+      color: #0277bd;
+      border-bottom: 3px solid #81d4fa;
+      padding-bottom: 5px;
+    }
+    .creator {
+      background: #e3f2fd;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      font-weight: bold;
+      color: #01579b;
+    }
+    .world {
+      margin: 25px 0;
+      padding: 20px;
+      border: 2px dashed #81d4fa;
+      border-radius: 15px;
+      background: #f8fdff;
+    }
+    .task {
+      margin: 15px 0;
+      padding: 15px;
+      background: #e1f5fe;
+      border-radius: 10px;
+    }
+    button {
+      background: #0288d1;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 10px 0;
+    }
+    button:hover {
+      background: #0277bd;
+    }
+    .badge {
+      font-size: 20px;
+      margin: 5px;
+      padding: 10px 15px;
+      background: #ffecb3;
+      border-radius: 12px;
+      display: inline-block;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .gallery {
+      margin: 20px 0;
+      text-align: center;
+    }
+    .gallery img {
+      width: 120px;
+      height: 120px;
+      border: 3px solid #0288d1;
+      border-radius: 15px;
+      margin: 5px;
+      object-fit: cover;
+    }
+    .certificate {
+      background: #fff8e1;
+      padding: 20px;
+      border: 3px solid gold;
+      border-radius: 15px;
+      margin: 20px 0;
+      text-align: center;
+      font-weight: bold;
+      color: #5d4037;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    .hidden {
+      display: none;
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎮 مغامرة التفوق: رحلة بداية العام الدراسي</h1>
+    <div class="creator">
+      🔹 من إعداد: <strong>مريم البدري</strong> و<strong>محمد البدري</strong>
+    </div>
+
+    <p>
+      أهلاً بك في مغامرة النجاح! اجتاز العوالم الخمسة، واحصل على أوسمة التفوق، ثم شارك صورتك مع مريم ومحمد!
+    </p>
+
+    <!-- شخصيات -->
+    <div style="display:flex; justify-content:space-around; margin: 20px 0;">
+      <div style="text-align:center;">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135768.png" width="80" alt="مريم">
+        <h3>مريم البدري</h3>
+        <p style="color:#0277bd;">"النجاح يبدأ من قلبي!"</p>
+      </div>
+      <div style="text-align:center;">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135717.png" width="80" alt="محمد">
+        <h3>محمد البدري</h3>
+        <p style="color:#0277bd;">"أنا أقدر، وأنا أتحدى!"</p>
+      </div>
+    </div>
+
+    <!-- عوالم اللعبة -->
+    <h2>🌍 العوالم الخمسة</h2>
+
+    <!-- العالم 1 -->
+    <div class="world">
+      <h3>🌟 العالم الأول: عالم التوقيت (ساعة النجاح)</h3>
+      <div class="task">
+        <p>رتب جدول يومك الدراسي (من 6 صباحًا إلى 10 مساءً) ليشمل:</p>
+        <ul>
+          <li>النوم المبكر</li>
+          <li>الصلاة</li>
+          <li>المدرسة</li>
+          <li>الواجبات</li>
+          <li>المراجعة</li>
+          <li>اللعب</li>
+        </ul>
+        <textarea placeholder="اكتب جدولك هنا..." id="schedule"></textarea>
+        <button onclick="completeWorld(1)">أكملت! أعطيني وسامي 🏅</button>
+        <div id="badge1" class="badge hidden">🏅 وسام الدقيق – حارس الوقت</div>
+      </div>
+    </div>
+
+    <!-- العالم 2 -->
+    <div class="world">
+      <h3>🧠 العالم الثاني: عالم التركيز (مختبر الانتباه)</h3>
+      <div class="task">
+        <p>حلّ الألغاز التالية بدون مشتتات!</p>
+        <p>1. ما اسم العضو الذي ي lọc الدم؟ ______</p>
+        <p>2. ما ناتج ٦ × ٧؟ ______</p>
+        <p>3. ما جمع كلمة "مدرسة"؟ ______</p>
+        <button onclick="completeWorld(2)">أكملت! أعطيني وسامي 🧠</button>
+        <div id="badge2" class="badge hidden">🧠 وسام المُركّز – فارس الانتباه</div>
+      </div>
+    </div>
+
+    <!-- العالم 3 -->
+    <div class="world">
+      <h3>🏔️ العالم الثالث: عالم التحدي (جبل الأسئلة)</h3>
+      <div class="task">
+        <p>اختر مادة وحل 3 أسئلة صعبة:</p>
+        <select id="subject">
+          <option>اختر مادة</option>
+          <option>رياضيات</option>
+          <option>علوم</option>
+          <option>لغة عربية</option>
+        </select>
+        <textarea placeholder="اكتب الأسئلة والإجابات هنا..." id="answers"></textarea>
+        <button onclick="completeWorld(3)">أكملت! أعطيني وسامي 🏔️</button>
+        <div id="badge3" class="badge hidden">🏔️ وسام المُتحدى – بطل الجبل</div>
+      </div>
+    </div>
+
+    <!-- العالم 4 -->
+    <div class="world">
+      <h3>🤝 العالم الرابع: عالم التعاون (قرية الأصدقاء)</h3>
+      <div class="task">
+        <p>اشرح لزميلك كيف تحل مسألة رياضيات بسيطة (مثل: ٢٥ + ١٧).</p>
+        <p>استخدم: أولاً، ثم، أخيرًا.</p>
+        <textarea placeholder="اكتب شرحك هنا..." id="explain"></textarea>
+        <button onclick="completeWorld(4)">أكملت! أعطيني وسامي 🤝</button>
+        <div id="badge4" class="badge hidden">🤝 وسام المعين – صديق النجاح</div>
+      </div>
+    </div>
+
+    <!-- العالم 5 -->
+    <div class="world">
+      <h3>👑 العالم الخامس: عالم التفوق (قلعة النجاح)</h3>
+      <div class="task">
+        <p>اكتب هدفًا دراسيًا لهذا الفصل:</p>
+        <input type="text" id="goal" placeholder="مثال: أريد أن أكون من الأوائل في الرياضيات">
+        <button onclick="completeWorld(5)">أكملت! أعطيني وسامي 👑</button>
+        <div id="badge5" class="badge hidden">👑 وسام القائد – فاتح قلعة التفوق</div>
+      </div>
+    </div>
+
+    <!-- شهادة النجاح -->
+    <div id="certificate" class="certificate hidden">
+      <h2>شهادة بطل التفوق</h2>
+      <p>يُمنح هذا التقدير إلى:</p>
+      <h3 id="certName">[اسمك]</h3>
+      <p>لإكماله "مغامرة التفوق" بنجاح!</p>
+      <p>من إعداد: مريم البدري ومحمد البدري 💡</p>
+      <p>التاريخ: <span id="date"></span></p>
+      <button onclick="downloadCert()">💾 حفظ الشهادة</button>
+    </div>
+
+    <!-- رفع الصورة -->
+    <h2>📸 شارك وسامك مع مريم ومحمد!</h2>
+    <p>التقط صورة لأوسمتك أو شهادتك، وارفعها هنا (افتراضيًا):</p>
+    <input type="file" accept="image/*" id="uploadPhoto">
+    <button onclick="uploadPhoto()">📤 رفع الصورة</button>
+
+    <!-- معرض الأوسمة -->
+    <div class="gallery">
+      <h3>🖼️ معرض أوسمة الطلاب (من إعداد مريم ومحمد)</h3>
+      <p>هنا تظهر الصور التي يشاركها الطلاب!</p>
+      <div id="photoGallery"></div>
+    </div>
+
+    <footer>
+      &copy; 2025 مغامرة التفوق - ابتكار: مريم البدري ومحمد البدري ❤️<br>
+      "صممناها لكم… والنجاح صنعتموه أنتم!"
+    </footer>
+  </div>
+
+  <script>
+    // تاريخ اليوم
+    document.getElementById("date").textContent = new Date().toLocaleDateString('ar-SA');
+
+    // أوسمة مكتملة
+    const badges = [false, false, false, false, false];
+
+    function completeWorld(worldNum) {
+      badges[worldNum - 1] = true;
+      document.getElementById(`badge${worldNum}`).classList.remove("hidden");
+
+      // إذا أكمل كل العوالم
+      if (badges.every(b => b)) {
+        document.getElementById("certificate").classList.remove("hidden");
+        document.getElementById("certName").textContent = prompt("ما اسمك؟") || "طالب متفوق";
+      }
+    }
+
+    function uploadPhoto() {
+      const file = document.getElementById("uploadPhoto").files[0];
+      if (!file) {
+        alert("الرجاء اختيار صورة!");
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = document.createElement("img");
+        img.src = e.target.result;
+        img.alt = "صورة وسام";
+        document.getElementById("photoGallery").appendChild(img);
+        alert("تم الرفع! مريم ومحمد شايفينك! 🌟");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function downloadCert() {
+      alert("في النسخة الواقعية: سيتم حفظ الشهادة كصورة.\nفي هذه النسخة: تخيل أنك حفظتها! 🎉");
+    }
+  </script>
+</body>
+</html>
